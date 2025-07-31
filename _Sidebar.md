@@ -1,8 +1,8 @@
 ## [:pushpin: 팀 공지사항](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD)
-- [:straight_ruler: 컨벤션](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD#%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [:file_cabinet: 템플릿](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD#%ED%85%9C%ED%94%8C%EB%A6%BF)
 - [👤 담당자]()
 - [👥 팀원소개]()
+- [:straight_ruler: 컨벤션](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD#%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [:file_cabinet: 템플릿](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD#%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 ## 📝 문서
 - [📄 개발자용 참고 목록]()
