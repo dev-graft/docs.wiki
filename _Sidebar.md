@@ -1,17 +1,13 @@
 ## [:pushpin: 팀 공지사항](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD)
 - [:straight_ruler: 컨벤션](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD#%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [:file_cabinet: 템플릿](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD#%ED%85%9C%ED%94%8C%EB%A6%BF)
+- [👤 담당자]()
+- [👥 팀원소개]()
 
-## :rocket: 기획 문서
+## 📝 : 문서
+- [📄 개발자용 참고 목록]()
+- [:book: 업데이트 목록](업데이트-목록)
+- [⚠️ 장애 대응 리포트]()
 
-- [:ledger: 기획서](기획서)
-- [:framed_picture: 스토리 보드](해당-경로에-스토리-보드-링크를-첨부해주세요)
-- [:sunny: UML](UML)
-- [프로젝트 진행상황](프로젝트-생성-후-경로를-넣어주세요)
-
-
-## 기록
-
-- [:briefcase: 회의록 목록](회의록-목록)
-- [:date: 데일리 목록](데일리-목록)
-- [:bulb: 업데이트 목록](업데이트-목록)
+## 📝 : 서비스 운영
+- 없음
