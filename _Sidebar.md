@@ -1,6 +1,6 @@
 ## [:pushpin: 팀 공지사항](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD)
 - [👤 담당자](https://github.com/dev-graft/docs/blob/main/README.md)
-- [👥 팀원소개](https://github.com/dev-graft/docs/wiki/%F0%9F%93%8C-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
+- [👥 팀원소개](https://github.com/dev-graft/docs/wiki/%F0%9F%91%A5-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 - [:straight_ruler: 컨벤션](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD#%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [:file_cabinet: 템플릿](https://github.com/dev-graft/.github/wiki/%ED%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD#%ED%85%9C%ED%94%8C%EB%A6%BF)
 
